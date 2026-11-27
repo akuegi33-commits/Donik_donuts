@@ -351,24 +351,65 @@
     <aside id="sidebar">
         <div class="sidebar-brand">
             <div class="logo-wrap">
-                {{-- Logo SVG Donik Donuts --}}
-                <svg class="logo-circle" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="22" cy="22" r="22" fill="#d4522a"/>
-                    <circle cx="22" cy="22" r="18" fill="#ffffff"/>
-                    <!-- Donut shape -->
-                    <circle cx="22" cy="22" r="11" fill="#f97316" stroke="#d4522a" stroke-width="1.5"/>
-                    <circle cx="22" cy="22" r="5" fill="#ffffff"/>
-                    <!-- Sprinkles -->
-                    <rect x="16" y="12" width="3" height="1.5" rx="0.75" fill="#ec4899" transform="rotate(-30 16 12)"/>
-                    <rect x="26" y="13" width="3" height="1.5" rx="0.75" fill="#3b82f6" transform="rotate(20 26 13)"/>
-                    <rect x="29" y="21" width="3" height="1.5" rx="0.75" fill="#22c55e" transform="rotate(-10 29 21)"/>
-                    <rect x="26" y="29" width="3" height="1.5" rx="0.75" fill="#f59e0b" transform="rotate(40 26 29)"/>
-                    <rect x="16" y="30" width="3" height="1.5" rx="0.75" fill="#ec4899" transform="rotate(-20 16 30)"/>
-                    <rect x="12" y="22" width="3" height="1.5" rx="0.75" fill="#a855f7" transform="rotate(10 12 22)"/>
-                    <!-- Text DONIK -->
-                    <text x="22" y="24.5" text-anchor="middle" font-family="Arial Black, sans-serif" font-weight="900" font-size="5.5" fill="#7c2d12">DONIK</text>
-                    <!-- Text DONUTS -->
-                    <text x="22" y="30.5" text-anchor="middle" font-family="Arial Black, sans-serif" font-weight="900" font-size="4" fill="#7c2d12">DONUTS</text>
+                {{-- Logo SVG Donik Donuts - Dark Circle Style --}}
+                <svg class="logo-circle" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Background hitam -->
+                    <circle cx="50" cy="50" r="50" fill="#2b2b2b"/>
+                    <circle cx="50" cy="50" r="47" fill="none" stroke="#ffffff" stroke-width="1.2"/>
+                    <!-- Sprinkle warna-warni di background -->
+                    <rect x="14" y="30" width="7" height="2.5" rx="1.25" fill="#ec4899" transform="rotate(-45 14 30)"/>
+                    <rect x="22" y="15" width="7" height="2.5" rx="1.25" fill="#22c55e" transform="rotate(-20 22 15)"/>
+                    <rect x="40" y="10" width="7" height="2.5" rx="1.25" fill="#f59e0b" transform="rotate(10 40 10)"/>
+                    <rect x="60" y="8" width="7" height="2.5" rx="1.25" fill="#3b82f6" transform="rotate(30 60 8)"/>
+                    <rect x="78" y="18" width="7" height="2.5" rx="1.25" fill="#ec4899" transform="rotate(-15 78 18)"/>
+                    <rect x="85" y="38" width="7" height="2.5" rx="1.25" fill="#22c55e" transform="rotate(50 85 38)"/>
+                    <rect x="83" y="62" width="7" height="2.5" rx="1.25" fill="#f59e0b" transform="rotate(-30 83 62)"/>
+                    <rect x="72" y="80" width="7" height="2.5" rx="1.25" fill="#a855f7" transform="rotate(20 72 80)"/>
+                    <rect x="52" y="88" width="7" height="2.5" rx="1.25" fill="#ec4899" transform="rotate(-10 52 88)"/>
+                    <rect x="30" y="85" width="7" height="2.5" rx="1.25" fill="#3b82f6" transform="rotate(40 30 85)"/>
+                    <rect x="12" y="68" width="7" height="2.5" rx="1.25" fill="#22c55e" transform="rotate(-35 12 68)"/>
+                    <rect x="8" y="48" width="7" height="2.5" rx="1.25" fill="#f59e0b" transform="rotate(15 8 48)"/>
+                    <!-- Teks melingkar "DONAT KENTANG PREMIUM" -->
+                    <path id="topArc" d="M 50,50 m -38,0 a 38,38 0 1,1 76,0" fill="none"/>
+                    <text font-family="Arial Black,sans-serif" font-weight="900" font-size="9.5" fill="#ffffff" letter-spacing="2">
+                        <textPath href="#topArc" startOffset="4%">DONAT KENTANG PREMIUM</textPath>
+                    </text>
+                    <!-- Donut body (kuning-oranye) -->
+                    <ellipse cx="50" cy="49" rx="22" ry="8" fill="rgba(0,0,0,.2)"/>
+                    <circle cx="50" cy="45" r="20" fill="#f5b800"/>
+                    <!-- Glaze pink -->
+                    <circle cx="50" cy="45" r="20" fill="#f48fb1"/>
+                    <circle cx="50" cy="45" r="20" fill="url(#glazeGrad)" opacity=".9"/>
+                    <!-- Lubang donut -->
+                    <circle cx="50" cy="45" r="7" fill="#2b2b2b"/>
+                    <!-- Highlight glaze -->
+                    <ellipse cx="43" cy="36" rx="6" ry="3.5" fill="rgba(255,255,255,.35)" transform="rotate(-20 43 36)"/>
+                    <!-- Sprinkle di atas donut -->
+                    <rect x="36" y="34" width="6" height="2" rx="1" fill="#ec4899" transform="rotate(-20 36 34)"/>
+                    <rect x="52" y="30" width="6" height="2" rx="1" fill="#3b82f6" transform="rotate(15 52 30)"/>
+                    <rect x="61" y="38" width="6" height="2" rx="1" fill="#22c55e" transform="rotate(-10 61 38)"/>
+                    <rect x="56" y="52" width="6" height="2" rx="1" fill="#f59e0b" transform="rotate(30 56 52)"/>
+                    <rect x="38" y="53" width="6" height="2" rx="1" fill="#a855f7" transform="rotate(-25 38 53)"/>
+                    <!-- Titik-titik kecil -->
+                    <circle cx="45" cy="38" r="1.2" fill="#c2185b"/>
+                    <circle cx="55" cy="36" r="1.2" fill="#c2185b"/>
+                    <circle cx="60" cy="45" r="1.2" fill="#c2185b"/>
+                    <circle cx="53" cy="53" r="1.2" fill="#c2185b"/>
+                    <circle cx="41" cy="50" r="1.2" fill="#c2185b"/>
+                    <!-- Teks DON.IK di bawah -->
+                    <text x="50" y="75" text-anchor="middle" font-family="Arial Black,sans-serif" font-weight="900" font-size="8" fill="url(#donikGrad)">DON.IK</text>
+                    <text x="50" y="82" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="4" fill="rgba(255,255,255,.5)" letter-spacing="1.5">GRUP</text>
+                    <defs>
+                        <linearGradient id="glazeGrad" x1="30" y1="30" x2="70" y2="60" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#f8bbd0"/>
+                            <stop offset="100%" stop-color="#e91e8c"/>
+                        </linearGradient>
+                        <linearGradient id="donikGrad" x1="30" y1="70" x2="70" y2="80" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#a855f7"/>
+                            <stop offset="50%" stop-color="#ffffff"/>
+                            <stop offset="100%" stop-color="#3b82f6"/>
+                        </linearGradient>
+                    </defs>
                 </svg>
                 <div>
                     <div class="logo-text">Donik Donuts</div>
