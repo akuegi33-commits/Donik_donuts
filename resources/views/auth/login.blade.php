@@ -619,13 +619,6 @@ html,body{height:100%;font-family:'Poppins',sans-serif;-webkit-font-smoothing:an
                 </button>
             </form>
 
-            <div class="divider"><span>atau</span></div>
-
-            <button type="button" class="btn-qris">
-                <i class="bi bi-qr-code-scan"></i>
-                Login dengan QRIS
-            </button>
-
             <div class="footer-note">
                 <i class="bi bi-suit-heart-fill"></i>
                 {{ date('Y') }} Donik Donuts. All rights reserved.

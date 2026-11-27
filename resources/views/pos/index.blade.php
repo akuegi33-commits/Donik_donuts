@@ -384,19 +384,47 @@ html,body{height:100%;overflow:hidden;font-family:'DM Sans',sans-serif;backgroun
 {{-- TOPBAR --}}
 <header class="topbar">
   <a href="{{ route('dashboard') }}" class="brand">
-    <svg width="32" height="32" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <circle cx="22" cy="22" r="22" fill="#d4522a"/>
-      <circle cx="22" cy="22" r="18" fill="#ffffff"/>
-      <circle cx="22" cy="22" r="11" fill="#f97316" stroke="#d4522a" stroke-width="1.5"/>
-      <circle cx="22" cy="22" r="5" fill="#ffffff"/>
-      <rect x="16" y="12" width="3" height="1.5" rx="0.75" fill="#ec4899" transform="rotate(-30 16 12)"/>
-      <rect x="26" y="13" width="3" height="1.5" rx="0.75" fill="#3b82f6" transform="rotate(20 26 13)"/>
-      <rect x="29" y="21" width="3" height="1.5" rx="0.75" fill="#22c55e" transform="rotate(-10 29 21)"/>
-      <rect x="26" y="29" width="3" height="1.5" rx="0.75" fill="#f59e0b" transform="rotate(40 26 29)"/>
-      <rect x="16" y="30" width="3" height="1.5" rx="0.75" fill="#ec4899" transform="rotate(-20 16 30)"/>
-      <rect x="12" y="22" width="3" height="1.5" rx="0.75" fill="#a855f7" transform="rotate(10 12 22)"/>
-      <text x="22" y="24.5" text-anchor="middle" font-family="Arial Black,sans-serif" font-weight="900" font-size="5.5" fill="#7c2d12">DONIK</text>
-      <text x="22" y="30.5" text-anchor="middle" font-family="Arial Black,sans-serif" font-weight="900" font-size="4" fill="#7c2d12">DONUTS</text>
+    <svg width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="50" fill="#2b2b2b"/>
+      <circle cx="50" cy="50" r="47" fill="none" stroke="#ffffff" stroke-width="1.2"/>
+      <rect x="14" y="30" width="7" height="2.5" rx="1.25" fill="#ec4899" transform="rotate(-45 14 30)"/>
+      <rect x="22" y="15" width="7" height="2.5" rx="1.25" fill="#22c55e" transform="rotate(-20 22 15)"/>
+      <rect x="40" y="10" width="7" height="2.5" rx="1.25" fill="#f59e0b" transform="rotate(10 40 10)"/>
+      <rect x="60" y="8"  width="7" height="2.5" rx="1.25" fill="#3b82f6" transform="rotate(30 60 8)"/>
+      <rect x="78" y="18" width="7" height="2.5" rx="1.25" fill="#ec4899" transform="rotate(-15 78 18)"/>
+      <rect x="85" y="38" width="7" height="2.5" rx="1.25" fill="#22c55e" transform="rotate(50 85 38)"/>
+      <rect x="83" y="62" width="7" height="2.5" rx="1.25" fill="#f59e0b" transform="rotate(-30 83 62)"/>
+      <rect x="72" y="80" width="7" height="2.5" rx="1.25" fill="#a855f7" transform="rotate(20 72 80)"/>
+      <rect x="52" y="88" width="7" height="2.5" rx="1.25" fill="#ec4899" transform="rotate(-10 52 88)"/>
+      <rect x="30" y="85" width="7" height="2.5" rx="1.25" fill="#3b82f6" transform="rotate(40 30 85)"/>
+      <rect x="12" y="68" width="7" height="2.5" rx="1.25" fill="#22c55e" transform="rotate(-35 12 68)"/>
+      <rect x="8"  y="48" width="7" height="2.5" rx="1.25" fill="#f59e0b" transform="rotate(15 8 48)"/>
+      <defs>
+        <path id="topArcPos" d="M 50,50 m -38,0 a 38,38 0 1,1 76,0"/>
+        <linearGradient id="glazePos" x1="30" y1="30" x2="70" y2="60" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#f8bbd0"/>
+          <stop offset="100%" stop-color="#e91e8c"/>
+        </linearGradient>
+        <linearGradient id="donikPos" x1="30" y1="70" x2="70" y2="80" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#a855f7"/>
+          <stop offset="50%" stop-color="#ffffff"/>
+          <stop offset="100%" stop-color="#3b82f6"/>
+        </linearGradient>
+      </defs>
+      <text font-family="Arial Black,sans-serif" font-weight="900" font-size="9.5" fill="#ffffff" letter-spacing="2">
+        <textPath href="#topArcPos" startOffset="4%">DONAT KENTANG PREMIUM</textPath>
+      </text>
+      <circle cx="50" cy="45" r="20" fill="#f5b800"/>
+      <circle cx="50" cy="45" r="20" fill="url(#glazePos)" opacity=".9"/>
+      <circle cx="50" cy="45" r="7" fill="#2b2b2b"/>
+      <ellipse cx="43" cy="36" rx="6" ry="3.5" fill="rgba(255,255,255,.35)" transform="rotate(-20 43 36)"/>
+      <rect x="36" y="34" width="6" height="2" rx="1" fill="#ec4899" transform="rotate(-20 36 34)"/>
+      <rect x="52" y="30" width="6" height="2" rx="1" fill="#3b82f6" transform="rotate(15 52 30)"/>
+      <rect x="61" y="38" width="6" height="2" rx="1" fill="#22c55e" transform="rotate(-10 61 38)"/>
+      <rect x="56" y="52" width="6" height="2" rx="1" fill="#f59e0b" transform="rotate(30 56 52)"/>
+      <rect x="38" y="53" width="6" height="2" rx="1" fill="#a855f7" transform="rotate(-25 38 53)"/>
+      <text x="50" y="75" text-anchor="middle" font-family="Arial Black,sans-serif" font-weight="900" font-size="8" fill="url(#donikPos)">DON.IK</text>
+      <text x="50" y="82" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="4" fill="rgba(255,255,255,.5)" letter-spacing="1.5">GRUP</text>
     </svg>
     Donik Donuts
   </a>
@@ -425,24 +453,9 @@ html,body{height:100%;overflow:hidden;font-family:'DM Sans',sans-serif;backgroun
   <div class="cat-section">Menu</div>
   <button class="cat-btn on" data-cat="all">
     <span class="ico"><i class="bi bi-list"></i></span>
-    <span class="lbl">Semua</span>
+    <span class="lbl">All Varian</span>
     <span class="num" id="cnt-all">-</span>
   </button>
-  @foreach($categories as $cat)
-  @php
-    $icons = [
-      'TEA SERIES'    => '<i class="bi bi-cup-hot"></i>',
-      'YAKULT SERIES' => '<i class="bi bi-droplet-fill"></i>',
-      'BLEND SERIES'  => '<i class="bi bi-layers-fill"></i>',
-      'COFFEE SERIES' => '<i class="bi bi-cup-fill"></i>',
-    ];
-  @endphp
-  <button class="cat-btn" data-cat="{{ $cat->id }}">
-    <span class="ico">{!! $icons[$cat->name] ?? '<i class="bi bi-cup"></i>' !!}</span>
-    <span class="lbl">{{ $cat->name }}</span>
-    <span class="num" id="cnt-{{ $cat->id }}">{{ $cat->products->count() }}</span>
-  </button>
-  @endforeach
 </aside>
 
 {{-- PRODUCT GRID --}}
@@ -450,16 +463,13 @@ html,body{height:100%;overflow:hidden;font-family:'DM Sans',sans-serif;backgroun
   <div class="search-bar">
     <div class="search-inner">
       <i class="bi bi-search"></i>
-      <input id="srch" type="text" placeholder="Ketik nama minuman...">
+      <input id="srch" type="text" placeholder="Ketik nama donut...">
     </div>
   </div>
 
   {{-- Category tabs mobile --}}
   <div class="cat-tabs-mobile" id="catTabsMobile">
-    <button class="cat-tab-pill on" data-cat="all">Semua</button>
-    @foreach($categories as $cat)
-    <button class="cat-tab-pill" data-cat="{{ $cat->id }}">{{ $cat->name }}</button>
-    @endforeach
+    <button class="cat-tab-pill on" data-cat="all">All Varian</button>
   </div>
 
   <div class="prod-grid" id="grid">
@@ -482,7 +492,7 @@ html,body{height:100%;overflow:hidden;font-family:'DM Sans',sans-serif;backgroun
 
   <div class="empty-state" id="emptyState">
     <i class="bi bi-cup-straw" style="font-size:44px;color:#d1d5db"></i>
-    <div class="etxt">Pilih minuman untuk mulai</div>
+    <div class="etxt">Pilih donut untuk mulai</div>
   </div>
 
   <div class="cart-list" id="cartList"></div>
@@ -736,37 +746,115 @@ html,body{height:100%;overflow:hidden;font-family:'DM Sans',sans-serif;backgroun
   }
 
   /* SVG Cup */
+  /* Donut SVG sesuai rasa */
   function cupSVG(name) {
     const n = name.toLowerCase();
-    let c = '#c8832a';
-    if (n.includes('coffee') || n.includes('latte') || n.includes('cappuccino') || n.includes('americano') || n.includes('dalgona') || n.includes('vietnam') || n.includes('hazelnut') || n.includes('caramel')) c = '#6b3a2a';
-    else if (n.includes('yakult'))                                             c = '#f4a261';
-    else if (n.includes('matcha'))                                             c = '#6aaa64';
-    else if (n.includes('taro'))                                               c = '#9b72cf';
-    else if (n.includes('thai'))                                               c = '#e07b39';
-    else if (n.includes('strawberry'))                                         c = '#e05c7a';
-    else if (n.includes('lemon'))                                              c = '#c8b832';
-    else if (n.includes('peach') || n.includes('mango'))                       c = '#f4a261';
-    else if (n.includes('brown sugar') || n.includes('okinawa'))               c = '#8b5e3c';
-    else if (n.includes('cheese'))                                             c = '#f4d03f';
-    else if (n.includes('wintermelon'))                                        c = '#7ec8a0';
-    else if (n.includes('grape'))                                              c = '#8e44ad';
-    else if (n.includes('jasmine'))                                            c = '#a0c878';
-    else if (n.includes('passion'))                                            c = '#e05c7a';
+
+    // Warna dasar donat (body/dough) - coklat keemasan
+    const dough = '#f5c842';
+    const doughDark = '#e8a800';
+
+    // Tentukan warna glaze, sprinkle, dan topping berdasarkan nama rasa
+    let glaze1 = '#f97316', glaze2 = '#ea6c00'; // default oranye
+    let sprinkles = '';
+    let topping = '';
+    let holeColor = 'var(--tea-p, #f4faf6)';
+
+    if (n.includes('coklat kacang')) {
+      glaze1 = '#5c3317'; glaze2 = '#3d1f08';
+      // kacang bulat
+      topping = '<ellipse cx="34" cy="38" rx="3" ry="2" fill="#c8860a"/>'
+               +'<ellipse cx="42" cy="34" rx="2.5" ry="1.8" fill="#b8760a"/>'
+               +'<ellipse cx="50" cy="39" rx="3" ry="2" fill="#c8860a"/>'
+               +'<ellipse cx="38" cy="45" rx="2.5" ry="1.8" fill="#b8760a"/>'
+               +'<ellipse cx="47" cy="44" rx="2.8" ry="1.9" fill="#c8860a"/>';
+    } else if (n.includes('coklat seres') || n.includes('coklat keju')) {
+      glaze1 = '#5c3317'; glaze2 = '#3d1f08';
+      sprinkles = '<rect x="30" y="34" width="6" height="2" rx="1" fill="#ec4899" transform="rotate(-20 30 34)"/>'
+                 +'<rect x="42" y="31" width="6" height="2" rx="1" fill="#3b82f6" transform="rotate(15 42 31)"/>'
+                 +'<rect x="51" y="37" width="6" height="2" rx="1" fill="#22c55e" transform="rotate(-10 51 37)"/>'
+                 +'<rect x="46" y="45" width="6" height="2" rx="1" fill="#f59e0b" transform="rotate(25 46 45)"/>'
+                 +'<rect x="33" y="44" width="6" height="2" rx="1" fill="#a855f7" transform="rotate(-15 33 44)"/>';
+      if (n.includes('keju')) {
+        topping = '<rect x="28" y="47" width="24" height="5" rx="2" fill="#f4d03f" opacity=".8"/>';
+      }
+    } else if (n.includes('vanilla keju')) {
+      glaze1 = '#fffde7'; glaze2 = '#fff176';
+      topping = '<rect x="27" y="47" width="26" height="5" rx="2.5" fill="#f4d03f" opacity=".85"/>'
+               +'<ellipse cx="40" cy="49.5" rx="10" ry="1.5" fill="#f9e44a" opacity=".5"/>';
+    } else if (n.includes('strawberry')) {
+      glaze1 = '#f06292'; glaze2 = '#c2185b';
+      sprinkles = '<circle cx="34" cy="36" r="1.5" fill="#fff"/>'
+                 +'<circle cx="44" cy="33" r="1.5" fill="#fff"/>'
+                 +'<circle cx="51" cy="40" r="1.5" fill="#fff"/>'
+                 +'<circle cx="46" cy="47" r="1.5" fill="#fff"/>'
+                 +'<circle cx="35" cy="45" r="1.5" fill="#fff"/>';
+      if (n.includes('keju')) {
+        topping = '<rect x="27" y="47" width="26" height="5" rx="2.5" fill="#f4d03f" opacity=".85"/>';
+      }
+    } else if (n.includes('vanilla sprinkle')) {
+      glaze1 = '#fff9e6'; glaze2 = '#ffe082';
+      sprinkles = '<rect x="30" y="34" width="7" height="2.5" rx="1.25" fill="#ec4899" transform="rotate(-25 30 34)"/>'
+                 +'<rect x="43" y="31" width="7" height="2.5" rx="1.25" fill="#3b82f6" transform="rotate(15 43 31)"/>'
+                 +'<rect x="52" y="38" width="7" height="2.5" rx="1.25" fill="#22c55e" transform="rotate(-10 52 38)"/>'
+                 +'<rect x="46" y="46" width="7" height="2.5" rx="1.25" fill="#f97316" transform="rotate(30 46 46)"/>'
+                 +'<rect x="32" y="45" width="7" height="2.5" rx="1.25" fill="#a855f7" transform="rotate(-20 32 45)"/>';
+    } else if (n.includes('matcha')) {
+      glaze1 = '#a3d977'; glaze2 = '#5a9e2f';
+      sprinkles = '<circle cx="35" cy="36" r="1.3" fill="#2d6a1e"/>'
+                 +'<circle cx="44" cy="33" r="1.3" fill="#2d6a1e"/>'
+                 +'<circle cx="51" cy="40" r="1.3" fill="#2d6a1e"/>'
+                 +'<circle cx="46" cy="47" r="1.3" fill="#2d6a1e"/>';
+    } else if (n.includes('taro')) {
+      glaze1 = '#ce93d8'; glaze2 = '#8e24aa';
+      sprinkles = '<rect x="31" y="35" width="6" height="2" rx="1" fill="#f8bbd0" transform="rotate(-15 31 35)"/>'
+                 +'<rect x="43" y="32" width="6" height="2" rx="1" fill="#f8bbd0" transform="rotate(20 43 32)"/>'
+                 +'<rect x="51" y="39" width="6" height="2" rx="1" fill="#f8bbd0" transform="rotate(-10 51 39)"/>'
+                 +'<rect x="45" y="46" width="6" height="2" rx="1" fill="#f8bbd0" transform="rotate(25 45 46)"/>';
+    } else if (n.includes('vanilla oreo')) {
+      glaze1 = '#fafafa'; glaze2 = '#e0e0e0';
+      topping = '<rect x="28" y="34" width="8" height="3" rx="1.5" fill="#212121" opacity=".8" transform="rotate(-10 28 34)"/>'
+               +'<rect x="42" y="31" width="8" height="3" rx="1.5" fill="#212121" opacity=".8" transform="rotate(10 42 31)"/>'
+               +'<rect x="50" y="39" width="8" height="3" rx="1.5" fill="#212121" opacity=".8" transform="rotate(-5 50 39)"/>'
+               +'<rect x="38" y="46" width="8" height="3" rx="1.5" fill="#212121" opacity=".8" transform="rotate(15 38 46)"/>';
+    } else if (n.includes('tiramisu')) {
+      glaze1 = '#d7ccc8'; glaze2 = '#8d6e63';
+      topping = '<rect x="25" y="31" width="30" height="4" rx="2" fill="#4e342e" opacity=".35"/>'
+               +'<ellipse cx="40" cy="40" rx="13" ry="2" fill="rgba(255,255,255,.4)"/>';
+      sprinkles = '<circle cx="33" cy="37" r="1.2" fill="#4e342e"/>'
+                 +'<circle cx="41" cy="34" r="1.2" fill="#4e342e"/>'
+                 +'<circle cx="49" cy="38" r="1.2" fill="#4e342e"/>'
+                 +'<circle cx="45" cy="45" r="1.2" fill="#4e342e"/>';
+      if (n.includes('keju')) {
+        topping += '<rect x="27" y="47" width="26" height="4" rx="2" fill="#f4d03f" opacity=".75"/>';
+      }
+    } else if (n.includes('red velvet')) {
+      glaze1 = '#e53935'; glaze2 = '#b71c1c';
+      topping = '<rect x="27" y="47" width="26" height="5" rx="2.5" fill="#fffde7" opacity=".9"/>'
+               +'<ellipse cx="40" cy="49.5" rx="10" ry="1.5" fill="#fff9c4" opacity=".5"/>';
+      sprinkles = '<circle cx="34" cy="36" r="1.3" fill="#fff"/>'
+                 +'<circle cx="44" cy="33" r="1.3" fill="#fff"/>'
+                 +'<circle cx="51" cy="40" r="1.3" fill="#fff"/>';
+    }
+
+    // Bayangan donat
+    const shadow = '<ellipse cx="40" cy="66" rx="20" ry="5" fill="rgba(0,0,0,.08)"/>';
+    // Body donat (cincin)
+    const body   = '<circle cx="40" cy="42" r="20" fill="' + doughDark + '"/>'
+                  +'<circle cx="40" cy="40" r="20" fill="' + dough + '"/>';
+    // Glaze (lapisan atas)
+    const glazeLayer = '<circle cx="40" cy="40" r="20" fill="' + glaze1 + '" opacity=".92"/>';
+    // Efek glaze highlight
+    const glazeShine = '<path d="M28 30 Q32 25 50 28 Q54 30 52 34 Q40 29 28 32 Z" fill="rgba(255,255,255,.25)"/>';
+    // Drip glaze kanan
+    const drip = '<path d="M56 36 Q62 38 60 46 Q58 50 56 48 Q59 44 58 38 Z" fill="' + glaze1 + '" opacity=".7"/>';
+    // Lubang donat
+    const hole  = '<circle cx="40" cy="40" r="8" fill="#f2f2f7"/>'
+                 +'<circle cx="40" cy="40" r="8" fill="rgba(0,0,0,.06)"/>';
+
     return '<svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">'
-      + '<path class="s1" d="M30 18 Q28 13 30 8" stroke="#9cbe9c" stroke-width="1.8" stroke-linecap="round"/>'
-      + '<path class="s2" d="M40 16 Q38 10 40 5" stroke="#9cbe9c" stroke-width="1.8" stroke-linecap="round"/>'
-      + '<path class="s3" d="M50 18 Q48 13 50 8" stroke="#9cbe9c" stroke-width="1.8" stroke-linecap="round"/>'
-      + '<ellipse cx="40" cy="66" rx="22" ry="5" fill="#e0d5c8"/>'
-      + '<ellipse cx="40" cy="64" rx="18" ry="3.5" fill="#ecdfd2"/>'
-      + '<path d="M20 32 Q19 55 28 60 Q40 64 52 60 Q61 55 60 32 Z" fill="white"/>'
-      + '<path d="M22 38 Q21 55 29 59 Q40 63 51 59 Q59 55 58 38 Z" fill="' + c + '" opacity=".85"/>'
-      + '<ellipse cx="40" cy="32" rx="20" ry="5" fill="white"/>'
-      + '<ellipse cx="40" cy="32" rx="20" ry="5" fill="' + c + '" opacity=".15"/>'
-      + '<ellipse cx="40" cy="32" rx="20" ry="5" stroke="#d8cfc6" stroke-width="1"/>'
-      + '<path d="M60 38 Q72 38 72 47 Q72 56 60 56" stroke="white" stroke-width="4" fill="none" stroke-linecap="round"/>'
-      + '<path d="M60 38 Q70 38 70 47 Q70 54 60 54" stroke="#d8cfc6" stroke-width="1" fill="none"/>'
-      + '<path d="M26 40 Q27 52 30 57" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity=".6"/>'
+      + shadow + body + glazeLayer + drip + glazeShine
+      + topping + sprinkles + hole
       + '</svg>';
   }
 

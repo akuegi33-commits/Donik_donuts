@@ -62,5 +62,11 @@ class DatabaseSeeder extends Seeder
                 'is_available' => true,
             ]));
         }
+
+        // Seed transaksi 7 hari terakhir
+        $this->call([
+            \Database\Seeders\SettingSeeder::class,
+            \Database\Seeders\TransactionSeeder::class,
+        ]);
     }
 }
